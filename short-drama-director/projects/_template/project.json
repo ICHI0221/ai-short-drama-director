@@ -1,0 +1,21 @@
+{
+  "project": "新项目名",
+  "episode": 1,
+  "premise": "一句话：谁、想要什么、被什么挡着",
+  "toneRules": "恋爱喜剧优先？还是别的。写死这一部的口气",
+  "platform": {
+    "aspect": "16:9",
+    "resolution": "720p",
+    "maxSegmentSeconds": 12,
+    "dialogueLang": "ja",
+    "reviewLang": "zh"
+  },
+  "assets": {
+    "characters": "assets/characters",
+    "scenes": "assets/scenes",
+    "props": "assets/props",
+    "voices": "assets/voices"
+  },
+  "factsPolicy": "成片事实 / 计划 / 未定三分，见 references/facts-vs-plan.md",
+  "generationPolicy": "不自动生成、不报价、不花积分；改节点需单独授权"
+}
